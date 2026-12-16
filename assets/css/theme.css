@@ -1,0 +1,75 @@
+/* Navy + royal purple + gold theme. Loaded after main.css. */
+:root {
+  --navy: #050023;
+  --purple: #2a0062;
+  --gold: #f2c230;
+  --gold-gradient: linear-gradient(135deg, #b8860b 0%, #ffd84d 45%, #fff37a 60%, #d4a017 100%);
+}
+
+:root, .light-background, .dark-background {
+  --background-color: #050023;
+  --default-color: #d9d4ee;
+  --heading-color: #ffffff;
+  --accent-color: #f2c230;
+  --surface-color: #140042;
+  --contrast-color: #050023; /* text on gold */
+}
+
+.light-background { --background-color: #0c0033; }
+
+:root {
+  --nav-color: #e6e2f5;
+  --nav-hover-color: #f2c230;
+  --nav-mobile-background-color: #140042;
+  --nav-dropdown-background-color: #140042;
+  --nav-dropdown-color: #e6e2f5;
+  --nav-dropdown-hover-color: #f2c230;
+}
+
+body { background: linear-gradient(160deg, var(--navy) 0%, var(--purple) 50%, var(--navy) 100%) fixed; }
+
+section:not(.hero), .section:not(.hero) { background-color: transparent; }
+
+.scrolled .header { --background-color: rgba(5, 0, 35, 0.92); border-bottom: 1px solid rgba(242, 194, 48, 0.45); }
+
+/* Hero: purple tint over the photo, gold typed role */
+.hero::before { background: linear-gradient(160deg, rgba(5, 0, 35, 0.85), rgba(42, 0, 98, 0.6)) !important; }
+.hero .typed { color: var(--gold); }
+
+/* Footer */
+.footer { --background-color: #03001a; border-top: 2px solid; border-image: var(--gold-gradient) 1; }
+
+/* Gold edge on cards */
+.profile-card, .detail-item, .exp-card, .timeline-content, .service-item,
+.portfolio-card, .info-item, .php-email-form, .portfolio-bottom {
+  background-color: var(--surface-color);
+  border: 1px solid rgba(242, 194, 48, 0.55) !important;
+}
+
+/* Gold gradient fills */
+.section-badge, .section-tag, .period-badge,
+.php-email-form button[type=submit], .btn-accent, .scroll-top,
+.profile-actions a, .portfolio-filters li.filter-active {
+  background: var(--gold-gradient) !important;
+  color: var(--navy) !important;
+  border-color: transparent !important;
+}
+.scroll-top i, .profile-actions a i { color: var(--navy) !important; }
+
+.form-control, .form-control:focus {
+  background-color: var(--navy) !important;
+  color: #ffffff !important;
+  border-color: rgba(242, 194, 48, 0.55) !important;
+}
+.form-control:focus { border-color: var(--gold) !important; box-shadow: none; }
+.form-control::placeholder { color: #9d96bf !important; }
+
+.profile-avatar img { border-color: var(--gold) !important; }
+
+/* Brand icons that ship as dark/black */
+.devicon-nextjs-plain, .devicon-django-plain, .devicon-flask-original { color: #ffffff; }
+
+.section-title .subtitle { color: var(--gold) !important; background: none; }
+
+.portfolio-card { padding: 10px; border-radius: 14px; }
+.portfolio-bottom { padding: 28px !important; border-radius: 14px; }
